@@ -1,5 +1,5 @@
 import { Hono } from 'hono'
-
+import About from './About'
 const app = new Hono()
 
 //app.get('/', (c) => {
@@ -21,6 +21,10 @@ app.get('/page', (c) => {
   return c.html(<View />)
 })
 
+
+app.get('/about', (c) => {
+  return c.html(<About />)
+})
 
 
 export default app
